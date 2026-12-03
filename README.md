@@ -33,6 +33,8 @@ Use Windows x64, PowerShell, and LLVM-MinGW. From the repository root, run `.\bu
 
 The build embeds `adaptive_ui.lua` and writes `dist/dinput8.dll`. The DLL forwards DirectInput calls to Windows and checks the game build before applying the patch.
 
+See the [build guide](BUILD.md) for the verified compiler download, DLL checks, and instructions to rebuild the install ZIP.
+
 ## Verification and troubleshooting
 
 - In-game checks covered 1920 × 1080, 1920 × 1200, and 1280 × 1024. Season 3's inventory correction was recorded in gameplay at 1920 × 1200.
