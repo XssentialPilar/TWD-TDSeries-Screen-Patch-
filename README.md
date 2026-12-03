@@ -6,8 +6,8 @@ A Windows x64 display patch for *The Walking Dead: The Telltale Definitive Serie
 
 ## Features
 
-- Fills the render target outside 16:9 and expands the 3D camera's field of view along the axis with more room. The 3D camera keeps its original projection at 16:9.
-- Scales the interface uniformly and keeps cursor selection aligned with its graphics. Supported menu backgrounds and overlays expand to cover the display.
+- **3D camera.** At 16:9 (1920 × 1080), the game keeps its original field of view and framing. For scenes framed at 16:9, a wider display such as 3440 × 1440 shows more on the left and right. A taller display such as 1920 × 1200 shows more above and below. The 3D scene fills the viewport at each of these ratios.
+- **Interface.** HUD and menu adjustments also apply at 16:9. The patch scales the interface uniformly and keeps cursor selection aligned with its graphics. Supported menu backgrounds and overlays expand to cover the display.
 - Keeps subtitles within safe margins while preserving their alignment. Aligns the season selector title and description with the selected card.
 - **Season 1.** Adjusts the menu artwork and navigation margins. Mouse interaction follows the visible selection dot.
 - **Season 2.** Adapts the menu backdrop and keeps the current chapter action on the selected card.
